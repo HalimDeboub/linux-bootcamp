@@ -1,4 +1,0 @@
-CREATE DATABASE IF NOT EXISTS moodle DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
-CREATE USER IF NOT EXISTS 'moodleuser'@'localhost' IDENTIFIED BY 'MoodleLab2026!';
-GRANT ALL PRIVILEGES ON moodle.* TO 'moodleuser'@'localhost';
-FLUSH PRIVILEGES;
