@@ -1,0 +1,10 @@
+2026-12-09 08:00:01 INFO systemd: Started OpenBSD Secure Shell server.
+2026-12-09 08:02:14 INFO apache2: Server configured -- resuming normal operations.
+2026-12-09 08:04:10 WARN kernel: Memory usage above 80% threshold.
+2026-12-09 08:05:22 ERROR apache2: [core:error] AH00124: Request exceeded the limit of 10 internal redirects.
+2026-12-09 08:07:45 INFO cron: (root) CMD (/usr/local/bin/backup_home.sh)
+2026-12-09 08:08:30 WARN sshd: Failed password for invalid user admin from 192.168.56.1 port 54322 ssh2
+2026-12-09 08:10:00 ERROR mysqld: Can't connect to local MySQL server through socket '/var/run/mysqld/mysqld.sock'
+2026-12-09 08:12:15 INFO ufw: [UFW BLOCK] IN=enp0s3 OUT= SRC=192.168.56.1 DST=192.168.56.101 PROTO=TCP DPT=3306
+2026-12-09 08:15:00 WARN disk: /var/log partition usage at 85%.
+2026-12-09 08:18:40 INFO systemd: Reloaded The Apache HTTP Server.

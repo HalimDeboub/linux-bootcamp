@@ -1,0 +1,11 @@
+[Unit]
+Description=Bootcamp Startup Background Service
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/bootcamp_startup.sh
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
