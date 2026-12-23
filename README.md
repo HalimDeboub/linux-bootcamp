@@ -49,5 +49,5 @@ Ce programme intensif et pratique vous permet de maîtriser les bases de l'admin
 
 ## Formateurs
 
-**Deboub Halim** && **Charik Abelsamie** && **Nekaa Abdelkader**— Bootcamp Administration Système Linux  
+**Deboub Halim** && **Charik Abdessamie** && **Nekaa Abdelkader**— Bootcamp Administration Système Linux  
 Bon apprentissage à toutes et à tous ! 🚀
